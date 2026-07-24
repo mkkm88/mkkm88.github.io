@@ -25,17 +25,17 @@ const Contact = () => {
           <h3 className="text-pretitle">Reach me at</h3>
           <ul className="skills-list" style={{ justifyContent: 'flex-start' }}>
             <li>
-              <a href="mailto:mohdmushtak59@gmail.com" className="mailtoui" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              <a href="mailto:mohdkasimkhan1999@gmail.com" className="mailtoui" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                 <FontAwesomeIcon icon={faEnvelope} style={{ color: '#DB4437' }} /> Email
               </a>
             </li>
             <li>
-              <a href="https://wa.me/917011152375" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              <a href="https://wa.me/917027407043" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                 <FontAwesomeIcon icon={faWhatsapp} style={{ color: '#25D366' }} /> WhatsApp
               </a>
             </li>
             <li>
-              <a href="https://t.me/mmstq" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              <a href="https://t.me/m_kk_m88" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                 <FontAwesomeIcon icon={faTelegram} style={{ color: '#2CA5E0' }} /> Telegram
               </a>
             </li>
@@ -45,12 +45,12 @@ const Contact = () => {
           <h3 className="text-pretitle">Social</h3>
           <ul className="skills-list" style={{ justifyContent: 'flex-start' }}>
             <li>
-              <a href="https://linkedin.com/in/mohdmustak" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              <a href="https://www.linkedin.com/in/mohdkasim1" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                 <FontAwesomeIcon icon={faLinkedin} style={{ color: '#0077B5' }} /> LinkedIn
               </a>
             </li>
             <li>
-              <a href="https://github.com/mmstq" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              <a href="https://github.com/mkkm88" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                 <FontAwesomeIcon icon={faGithub} style={{ color: 'var(--color-text-dark)' }} /> GitHub
               </a>
             </li>

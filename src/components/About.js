@@ -8,19 +8,23 @@ import {
   faDartLang,
   faJava,
   faReact,
-  faGithub
+  faGithub,
+  faNodeJs,
+  faCss3Alt
 } from '@fortawesome/free-brands-svg-icons';
 import {
   faDatabase,
-  faPlug
+  faPlug,
+  faCode
 } from '@fortawesome/free-solid-svg-icons';
 
 const About = () => {
   const languageSkills = [
     { icon: faDartLang, color: '#2899e4ff', name: 'Dart' },
     { icon: faJs, color: '#e5d96dff', name: 'JavaScript' },
-    { icon: faSwift, color: '#F05138', name: 'Swift' },
-    { icon: faPhp, color: 'var(--color-text-dark)', name: 'PHP' },
+    { icon: faJs, color: '#3178C6', name: 'TypeScript' },
+    // { icon: faSwift, color: '#F05138', name: 'Swift' },
+    // { icon: faPhp, color: 'var(--color-text-dark)', name: 'PHP' },
     { icon: faJava, color: '#df8c27ff', name: 'Java' },
     { icon: faPython, color: '#3776AB', name: 'Python' }
   ];
@@ -29,10 +33,18 @@ const About = () => {
     { icon: faFlutter, color: '#2899e4ff', name: 'Flutter' },
     { icon: faApple, color: 'var(--color-text-dark)', name: 'iOS' },
     { icon: faAndroid, color: '#3DDC84', name: 'Android' },
-    { icon: faStripe, color: '#008CDD', name: 'Stripe' },
+    // { icon: faStripe, color: '#008CDD', name: 'Stripe' },
     { icon: faReact, color: '#FFCA28', name: 'React' },
-    { icon: faLaravel, color: '#FF2D20', name: 'Laravel' },
-    { icon: faDatabase, color: '#336791', name: 'PostgreSQL' }
+    { icon: faReact, color: '#000000', name: 'Next.js' },
+    // { icon: faLaravel, color: '#FF2D20', name: 'Laravel' },
+    { icon: faNodeJs, color: '#68a063', name: 'Node.js' }
+  ];
+
+  const databaseSkills = [
+    { icon: faDatabase, color: '#336791', name: 'PostgreSQL' },
+    { icon: faCode, color: '#e535ab', name: 'TypeORM' },
+    { icon: faDatabase, color: '#FFCA28', name: 'Firebase' },
+    { icon: faDatabase, color: '#3ECF8E', name: 'Supabase' }
   ];
 
   const otherSkills = [
@@ -42,7 +54,8 @@ const About = () => {
     { icon: faAppStoreIos, color: '#0D96F6', name: 'iOS Store' },
     { icon: faLinux, color: '#FCC624', name: 'Linux' },
     { icon: faDocker, color: 'hsla(210, 92%, 58%, 1.00)', name: 'Docker' },
-    { icon: faAws, color: '#FF9900', name: 'AWS' },
+    { icon: faCss3Alt, color: '#38B2AC', name: 'TailwindCSS' },
+    // { icon: faAws, color: '#FF9900', name: 'AWS' },
 
   ];
 
@@ -52,7 +65,7 @@ const About = () => {
         <div className="column lg-6 md-12 about-info__pic-block">
           <img
             src={`${process.env.PUBLIC_URL}/assets/images/about-photo.png`}
-            alt="Mohd Mustak"
+            alt="Mohd Kasim"
             className="about-info__pic"
             data-animate-el
           />
@@ -67,7 +80,7 @@ const About = () => {
               I have made a lot of mistakes and learned a lot from them. I am full of energy,  have a learning attitude and easy to work with.
             </p>
             <a
-              href="https://docs.google.com/document/d/1qAU7TlKWQGD051blv1xFioC74BDI8PLNcO1wsJZJrXE/edit?tab=t.0"
+              href="https://docs.google.com/document/d/1ExUHYWmqTQ5ZXsQ7bbz8tyD1xyQtJTYBrAegU9LrgiU/edit?usp=sharing"
               className="btn btn--medium u-fullwidth"
               data-animate-el
               target="_blank"
@@ -114,6 +127,21 @@ const About = () => {
           </div>
 
           <div className="skills-section">
+            <h3 className="skills-subtitle">Database & ORM</h3>
+            <ul className="skills-list h1" data-animate-el>
+              {databaseSkills.map((skill, index) => (
+                <li key={index}>
+                  <FontAwesomeIcon
+                    icon={skill.icon}
+                    style={{ color: skill.color }}
+                  />
+                  <span>{skill.name}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="skills-section">
             <h3 className="skills-subtitle">Others</h3>
             <ul className="skills-list h1" data-animate-el>
               {otherSkills.map((skill, index) => (
@@ -140,34 +168,36 @@ const About = () => {
             <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">
-                <h4 className="timeline__title">Ulearna Tech (Dubai, UAE - Remote)</h4>
-                <h5 className="timeline__meta">Sr. Software Engineer (Flutter)</h5>
-                <p className="timeline__timeframe">November 2024 - Present</p>
+                <h4 className="timeline__title">Earnest Data Analytics (Noida)</h4>
+                <h5 className="timeline__meta">Fullstack Software Engineer (Flutter)</h5>
+                <p className="timeline__timeframe">June 2026 - Present</p>
               </div>
               <div className="timeline__desc">
-                <p>Lead & developed a property buying, selling, and renting platform for Gulf countries.
-                  Achieved 10K+ downloads within the first month without marketing spend. Built the app
-                  from scratch with multilingual localization, deep linking, and nearby property search.
-                  Published on both iOS and Play Store with 4.5+ rating.</p>
+                <p>Lead & developed the Benefitwise and Expensewise enterprise platforms,
+                  including advanced CRMs, expense trackers, and an immersive SSO travel portal.
+                  Architected scalable web and mobile apps from scratch using React, Next.js,
+                  Node.js, and Flutter. Streamlined complex sales workflows, automated data entry,
+                  and significantly elevated the overall user experience and performance.</p>
               </div>
             </div>
 
             <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">
-                <h4 className="timeline__title">SwiftAMS (Gurugram)</h4>
-                <h5 className="timeline__meta">Sr. Software Engineer (Flutter)</h5>
-                <p className="timeline__timeframe">August 2023 - October 2024</p>
+                <h4 className="timeline__title">Innovantage IT Consultancies India Private Limited (Hyderabad)</h4>
+                <h5 className="timeline__meta">Software Engineer (Flutter)</h5>
+                <p className="timeline__timeframe">July 2023 - May 2026</p>
               </div>
               <div className="timeline__desc">
-                <p>Led development of three mobile apps with end-to-end delivery capabilities.
-                  Built B2B mobile app boosting business engagement. Implemented Flutter CI/CD pipeline
-                  for white-labelled apps. Gained experience with PostgreSQL, NestJS, Docker, AWS (EC2),
-                  and Digital Ocean.</p>
+                <p>Engineered the Rateel cross-platform app with custom widgets and Firebase
+                  integrations, and built the Watchtower ReactJS web platform from scratch as the
+                  sole frontend developer. Integrated LLM AI features to enhance application
+                  intelligence. Managed scalable Flutter BLoC architectures and executed
+                  end-to-end deployments to both the iOS and Google Play stores.</p>
               </div>
             </div>
 
-            <div className="timeline__block">
+            {/* <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">
                 <h4 className="timeline__title">TaskEx (Remote - Australia)</h4>
@@ -180,9 +210,9 @@ const About = () => {
                   Designed real-time messaging and calendar features. Delivered cross-platform
                   support for iOS and Android.</p>
               </div>
-            </div>
+            </div> */}
 
-            <div className="timeline__block">
+            {/* <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">
                 <h4 className="timeline__title">Yasita Creations (Gurugram)</h4>
@@ -195,7 +225,7 @@ const About = () => {
                   with OTP. Increased operational efficiency by 40-45%. Developed intelligent inventory
                   and automated task assignment features.</p>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
 
@@ -208,12 +238,25 @@ const About = () => {
             <div className="timeline__block">
               <div className="timeline__bullet"></div>
               <div className="timeline__header">
-                <h4 className="timeline__title">Maharishi Dayanand University</h4>
-                <h5 className="timeline__meta">Bachelor of Technology in Computer Science</h5>
+                <h4 className="timeline__title">Maulana Azad National Urdu University</h4>
+                <h5 className="timeline__meta">Master's of Computer Application</h5>
+                <p className="timeline__timeframe">August 2023</p>
+              </div>
+              <div className="timeline__desc">
+                <p>Hyderabad, Telangana</p>
+              </div>
+            </div>
+          </div>
+          <div className="timeline" data-animate-el>
+            <div className="timeline__block">
+              <div className="timeline__bullet"></div>
+              <div className="timeline__header">
+                <h4 className="timeline__title">Maulana Azad National Urdu University</h4>
+                <h5 className="timeline__meta">Bachelor's of Computer Science</h5>
                 <p className="timeline__timeframe">August 2021</p>
               </div>
               <div className="timeline__desc">
-                <p>Rohtak, Haryana</p>
+                <p>Hyderabad, Telangana</p>
               </div>
             </div>
           </div>

@@ -1,6 +1,6 @@
-# Mohd Mustak - Portfolio Website (React)
+# Mohd Kasim - Portfolio Website (React)
 
-A modern, responsive portfolio website built with React.js showcasing the work and skills of Mohd Mustak, a Flutter Engineer & Full Stack Developer.
+A modern, responsive portfolio website built with React.js showcasing the work and skills of Mohd Kasim, a Flutter Engineer & Full Stack Developer.
 
 ## 🚀 Features
 
@@ -24,8 +24,8 @@ A modern, responsive portfolio website built with React.js showcasing the work a
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mmstq/mmstq.github.io.git
-   cd mmstq.github.io
+   git clone https://github.com/mkkm88/mkkm88.github.io.git
+   cd mkkm88.github.io
    ```
 
 2. **Install dependencies**
@@ -184,14 +184,14 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Mohd Mustak**
-- LinkedIn: [mohd-mustak-2b4100187](https://linkedin.com/in/mohdmustak)
-- GitHub: [mmstq](https://github.com/mmstq)
-- Email: mohdmushtak59@gmail.com
+**Mohd Kasim**
+- LinkedIn: [mohd-kasim](https://www.linkedin.com/in/mohdkasim1/)
+- GitHub: [mkkm88](https://github.com/mkkm88)
+- Email: mohdkasimkhan1999@gmail.com
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/mmstq/mmstq.github.io/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/mkkm88/mkkm88.github.io/issues).
 
 ## ⭐ Show your support
 

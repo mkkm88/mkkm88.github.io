@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="row">
         <div className="column ss-copyright">
           <span>© Copyright Mohd 2025</span>
-          <span>Design with ❤️ by Mohd Mustak</span>
+          <span>Design with ❤️ by Mohd Kasim</span>
         </div>
       </div>
     </footer>

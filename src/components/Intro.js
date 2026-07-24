@@ -17,7 +17,7 @@ const Intro = () => {
           </div>
 
           <h1 className="text-huge-title">
-            I am Mohd Mustak, <br />
+            I am Mohd Kasim, <br />
             a Senior Full Stack <br />
             Flutter Engineer <br />
             based in India.
@@ -26,12 +26,12 @@ const Intro = () => {
 
         <ul className="intro-social">
           <li>
-            <a href="https://linkedin.com/in/mohdmustak/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/mohdkasim1/" target="_blank" rel="noopener noreferrer">
               Linkedin
             </a>
           </li>
           <li>
-            <a href="https://github.com/mmstq" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/mkkm88" target="_blank" rel="noopener noreferrer">
               Github
             </a>
           </li>
@@ -41,7 +41,7 @@ const Intro = () => {
             </a>
           </li>
           <li>
-            <a href="https://linktr.ee/mmstq" target="_blank" rel="noopener noreferrer">
+            <a href="https://linktr.ee/mkkm.01" target="_blank" rel="noopener noreferrer">
               Linktree
             </a>
           </li>
